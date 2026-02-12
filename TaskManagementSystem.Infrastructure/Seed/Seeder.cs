@@ -4,7 +4,7 @@ using TaskManagmentSystem.Domain.Enums;
 
 namespace TaskManagmentSystem.Infrastructure.Persistence.Seed
 {
-    internal static class Seeder
+    public static class Seeder
     {
         public static void Seed(TaskManagmentDbContext context)
         {

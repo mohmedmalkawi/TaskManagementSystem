@@ -50,7 +50,7 @@ namespace TaskManagementSystem.API.Middlewares
 
         private static int ParseUserId(string userIdStr)
         {
-            if (Enum.TryParse<int>(userIdStr, true, out var id))
+            if (int.TryParse(userIdStr, out var id))
                 return id;
 
             throw new UnauthorizedException(ApplicationErrors.InvalidUserRole(userIdStr));
