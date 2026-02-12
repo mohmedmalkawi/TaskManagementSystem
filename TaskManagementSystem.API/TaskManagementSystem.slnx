@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../TaskManagementSystem.Infrastructure/TaskManagementSystem.Infrastructure.csproj" />
+  <Project Path="../TaskManagmentSystem.Application/TaskManagmentSystem.Application.csproj" />
+  <Project Path="../TaskManagmentSystem.Domain/TaskManagmentSystem.Domain.csproj" />
+  <Project Path="../Test/TaskManagementSystem.Test.csproj" Id="0ad419dc-9b70-4d82-ba63-060e752624e9" />
+  <Project Path="TaskManagementSystem.API.csproj" />
+</Solution>
